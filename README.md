@@ -1,0 +1,2 @@
+# Yus
+Jangan bersedih
